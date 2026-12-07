@@ -1,0 +1,52 @@
+[
+  {
+    "id": "hr_narodne_price",
+    "wiki": "hr",
+    "kind": "category",
+    "title": "Kategorija:Hrvatske narodne priče",
+    "label": "folk",
+    "author": "narodna (anonymous)",
+    "note": "Croatian folk tales",
+    "exclude": [
+      "Ciganin dobio okladu",
+      "Ciganin pred kadijom",
+      "Kršćanin i Turčin"
+    ],
+    "exclude_reason": "Built on ethnic/religious stereotypes; unsuitable as style examples for children's stories"
+  },
+  {
+    "id": "vuk_pripovijetke",
+    "wiki": "sr",
+    "kind": "links",
+    "title": "Српске народне приповијетке",
+    "exclude": [
+      "Предговор",
+      "Писмо Јакову Гриму",
+      "Вуков оглас за „Српске народне приповетке“ , 1853"
+    ],
+    "label": "folk",
+    "author": "Vuk Stefanović Karadžić (collector), 1870",
+    "note": "Ijekavian folk tales, Cyrillic on Wikisource, transliterated to Latin"
+  },
+  {
+    "id": "price_iz_davnine",
+    "wiki": "hr",
+    "kind": "category",
+    "title": "Kategorija:Priče iz davnine",
+    "label": "children",
+    "author": "Ivana Brlić-Mažuranić (d. 1938)",
+    "note": "Literary fairy tales for children; stories are split into subpages",
+    "exclude": [
+      "Priče iz davnine"
+    ]
+  },
+  {
+    "id": "corovic_pripovijetke",
+    "wiki": "sr",
+    "kind": "links",
+    "title": "Аутор:Светозар Ћоровић",
+    "label": "adult",
+    "author": "Svetozar Ćorović (Mostar, d. 1919)",
+    "note": "Ijekavian short stories set in Herzegovina; poems and very short pages are dropped during cleaning"
+  }
+]
